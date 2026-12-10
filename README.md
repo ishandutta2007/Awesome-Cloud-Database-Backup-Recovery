@@ -113,7 +113,12 @@ Below is a detailed comparison of commercial Cloud Database Backup, Cyber Resili
 
 ## 💖 Support
 
-If you find this curated directory helpful for architecting resilient cloud database backup and disaster recovery pipelines, please consider giving the repository a ⭐ **Star** and sharing it with your infrastructure and SRE teams!
+Thank you for exploring **Awesome Cloud Database Backup & Recovery**! 🙏 If you find this curated directory helpful for architecting resilient cloud database backup and disaster recovery pipelines, please consider:
+
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your infrastructure, SRE, and DevOps teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance
 
 ---
 
